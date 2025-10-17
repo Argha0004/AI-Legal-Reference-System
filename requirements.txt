@@ -1,0 +1,31 @@
+# Core dependencies
+python-dotenv==1.0.1        # For .env config
+tqdm==4.66.5                # Progress bars
+
+# PDF processing
+PyMuPDF==1.24.9             # PDF text extraction (fitz)
+pdfplumber==0.11.4          # Alternative PDF parser
+
+# Data cleaning & utilities
+pandas==2.2.3               # For metadata and chunk storage
+numpy==1.26.4               # Numerical ops
+
+# NLP / Embeddings
+sentence-transformers==3.2.1  # HuggingFace embeddings
+langchain==0.3.2             # Text splitting, RAG utilities
+langchain-community==0.3.2   # Extra support modules
+
+# Vector Database
+pinecone-client==4.1.2      # Pinecone vector DB
+faiss-cpu==1.8.0.post1      # Local FAISS for testing (CPU)
+
+# LLM Integration
+openai==1.47.0              # OpenAI API
+# or: anthropic, ollama, etc. if you test alt LLMs
+
+# UI / Frontend
+chainlit==1.2.0             # Prototype UI
+streamlit==1.38.0           # Optional frontend
+
+# Testing
+pytest==8.3.3               # Unit tests
